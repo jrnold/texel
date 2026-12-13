@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [jrnold/mathterm](https://github.com/jrnold/mathterm)**
+> and is archived. The plugin is now called `mathterm`; install it with
+> `/plugin install mathterm --marketplace jrnold/mathterm`.
+
 # texel
 
 > **This is a fork.** [jrnold/texel](https://github.com/jrnold/texel) is a fork
